@@ -14,4 +14,4 @@ It was actually my very first time coding in JS. But suprisingly -other than few
 
 First of all,  ***yes please***.
 
-Second of all, you can access to the website from this link: 
+Second of all, you can access to the website from this link: https://iboobey.github.io/iboos-tree-of-decoration/

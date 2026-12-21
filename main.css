@@ -150,3 +150,12 @@ body{
 .outline {
     background-color: transparent;
 }
+
+footer {
+    font-family: inherit;
+    font-weight: 300;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    margin: 1rem;
+}

@@ -38,7 +38,7 @@ let placing = false;
 
 
 function showGift(gift) {
-    const image = document.getElementById("img");
+    const image = document.createElement("img");
     image.src = gift.picture;
     image.className = "gift";
     image.style.left = gift.x + "%";
@@ -65,7 +65,7 @@ notebook.on("child_added", function (snapshot) {
 
 hangButton.addEventListener("click", function () {
     placing = true;
-    tree.classList.add(placing);
+    tree.classList.add("placing");
     hint.hidden = false;
     hangButton.hidden = true;
     cancelButton.hidden = false;
@@ -87,9 +87,9 @@ cancelButton.addEventListener("click", stopPlacing);
 tree.addEventListener("click", function (event) {
     if (!placing) return;
 
-    const box = tree.getBoundingClientRect;
+    const box = tree.getBoundingClientRect();
     tapX = Math.round((event.clientX - box.left) / box.width * 100);
-    tapY = Math.round((event.clientY - box.top) / box.width * 100);
+    tapY = Math.round((event.clientY - box.top) / box.height * 100);
 
     stopPlacing();
     writeBox.showModal();
@@ -109,15 +109,15 @@ form.addEventListener("submit", function (event) {
     });
 
     messageInput.value = "";
-    writeBox.closest();
+    writeBox.close();
 });
 
 
 formCancel.addEventListener("click", function () {
-    writeBox.closest();
+    writeBox.close();
 });
 
 
 closeButton.addEventListener("click", function () {
-    readBox.closest();
+    readBox.close();
 });

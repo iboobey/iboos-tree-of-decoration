@@ -20,9 +20,9 @@
             <img id="treeImg" src="tree.png" alt="iboo's tree">
         </div>
         
+        <p id="hint" hidden>tap the tree where you want your gift!</p>
         <button id="hangButton">Leave me a gift!</button>
         <button id="cancelButton" class="outline" hidden>:/ ?cancel? :[ </button>
-        <p id="hint" hidden>tap the tree where you want your gift!</p>
         
         
         <dialog id="writeBox">
@@ -40,13 +40,15 @@
                 <label for="nameInput">Your name:</label>
                 <input id="nameInput" type="text" maxlength="30" required>
 
-                <label for="messageInput">You message:</label>
+                <label for="messageInput">Your message:</label>
                 <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
 
                 <p class="note">Keep in mind that everyone who visits this site can see your message ./</p>
                 
-                <button type="submit">Hang message on tree ;]</button>
-                <button type="button" id="formCancel" class="outline">cancel >:[</button>
+                <div class="actions">
+                    <button type="submit">Hang message on tree ;]</button>
+                    <button type="button" id="formCancel" class="outline">cancel >:[</button>
+                </div>
             </form>
         </dialog>
 
